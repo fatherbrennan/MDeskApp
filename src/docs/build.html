@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build your app | MDeskApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <img src="mark.svg" width="32" height="32" alt="">
+      <strong>MDeskApp</strong>
+      <span>Documentation v0.1.0</span>
+      <small>Windows x64</small>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="Guide">
+      <a href="index.html">Overview</a>
+      <a aria-current="page">Build your app</a>
+      <a href="runtimes.html">Choose a runtime</a>
+      <a href="permissions.html">Network permissions</a>
+      <a href="troubleshooting.html">Troubleshooting</a>
+    </nav>
+    <main>
+      <h1>Build your app</h1>
+      <p class="lead">Use a Windows x64 machine to build both versions from the same files.</p>
+      <h2>1. Check the build tools</h2>
+      <p>Install Bun, Node.js, Rust with Cargo (MSVC), Visual Studio C++ Build Tools and the Windows SDK. The build also uses Windows PowerShell and the .NET Framework compiler. See the project README for tested versions. The first build may need internet access.</p>
+      <h2>2. Add your site</h2>
+      <p>Create <code>src/index.html</code>. Link to local files using paths relative to the page, such as <code>assets/style.css</code>.</p>
+      <pre><code>src/
+  index.html
+  assets/
+    style.css
+  docs/
+    index.html</code></pre>
+      <aside><strong>Remove this guide</strong> by deleting <code>src/docs/</code> after adding your own home page. Your <code>src/index.html</code> always opens first. Without it, the app opens <code>/docs/index.html</code>. The build needs at least one of these pages.</aside>
+      <h2>3. Build and run</h2>
+      <p>Close any running release. In the project folder, run the following command and wait for it to finish.</p>
+      <pre><code>bun run build</code></pre>
+      <p>Open <code>release/</code> in the project folder. Run either executable, approve your page if you trust it and check the links. Rebuild after each change. Everything in <code>src/</code> ships with the app, so keep private files out.</p>
+      <h2>4. Share a release</h2>
+      <p>Use the same files you tested. Each build updates these four files together.</p>
+      <pre><code>release/
+  MDeskApp-tauri-windows-x64.exe
+  MDeskApp-electron-windows-x64.exe
+  SHA256SUMS.txt
+  THIRD-PARTY-NOTICES.txt</code></pre>
+      <p>For a GitHub Release, attach all four files. Users need only one executable to run the app. The checksums let them verify their download. The notices list third-party licenses.</p>
+      <p>Keep source ZIPs outside <code>release/</code>. The build manages all four files in that folder.</p>
+      <footer><a href="runtimes.html">Choose a runtime <span aria-hidden="true">→</span></a></footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "MDeskApp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "bun test --parallel=2 --timeout=30000"
+  }
+}

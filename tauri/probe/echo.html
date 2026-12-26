@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>echo ready</title>
+<script>
+addEventListener("securitypolicyviolation", () => { document.title = "echo blocked" })
+const socket = new WebSocket("ws://127.0.0.1:45381/echo")
+socket.onopen = () => socket.send("fixture outbound")
+socket.onmessage = event => {
+  if (event.data === "fixture inbound") document.title = "echo received"
+  socket.close()
+}
+</script>

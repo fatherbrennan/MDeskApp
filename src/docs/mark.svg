@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 16 16" shape-rendering="crispEdges" role="img" aria-label="MDeskApp">
+  <path fill="#321835" d="M1 1H15V2H16V12H15V13H10V14H12V15H4V14H6V13H1V12H0V2H1Z"/>
+  <path fill="#733a88" d="M1 2H15V12H1ZM7 13H9V14H7Z"/>
+  <path fill="#fff" d="M1 2H15V10H1Z"/>
+  <path fill="#dfb9ec" d="M1 10H15V11H1Z"/>
+  <path fill="#321835" d="M3 4H4V5H5V6H6V5H7V4H8V9H7V6H6V7H5V6H4V9H3Z"/>
+  <path fill="#321835" d="M10 5H11V6H12V7H13V8H14V9H15V10H16V12H15V13H16V15H14V14H13V13H12V14H10Z"/>
+  <path fill="#ab47a3" d="M11 7H12V8H13V9H14V10H15V11H13V12H12V13H11ZM13 12H14V13H13ZM14 13H15V14H14Z"/>
+</svg>

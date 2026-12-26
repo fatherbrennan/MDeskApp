@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a runtime | MDeskApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <img src="mark.svg" width="32" height="32" alt="">
+      <strong>MDeskApp</strong>
+      <span>Documentation v0.1.0</span>
+      <small>Windows x64</small>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="Guide">
+      <a href="index.html">Overview</a>
+      <a href="build.html">Build your app</a>
+      <a aria-current="page">Choose a runtime</a>
+      <a href="permissions.html">Network permissions</a>
+      <a href="troubleshooting.html">Troubleshooting</a>
+    </nav>
+    <main>
+      <h1>Choose a runtime</h1>
+      <p class="lead">Both apps open the same site. Choose one executable from <code>release/</code> or download it from the GitHub release. Neither app needs an installer.</p>
+      <h2>Tauri</h2>
+      <pre><code>release/MDeskApp-tauri-windows-x64.exe</code></pre>
+      <p>Choose Tauri for a smaller file when Microsoft Edge WebView2 is installed. WebView2 renders the embedded pages. The app removes its temporary browser profile on normal exit.</p>
+      <h2>Electron</h2>
+      <pre><code>release/MDeskApp-electron-windows-x64.exe</code></pre>
+      <p>Choose Electron to ship a fixed version of Chromium. Its .NET Framework launcher unpacks the browser, site and permission helper into Windows TEMP at each launch. Allow extra disk space and startup time. The launcher removes this folder on normal exit.</p>
+      <h2>Write pages for both</h2>
+      <p>Use ordinary same-window links and forms. Tauri blocks new windows. Electron opens ordinary popup links in the current window and blocks popup forms with a request body. Both disable service workers.</p>
+      <footer><a href="permissions.html">Network permissions <span aria-hidden="true">→</span></a></footer>
+    </main>
+  </div>
+</body>
+</html>

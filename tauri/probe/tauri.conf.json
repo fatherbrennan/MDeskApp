@@ -1,0 +1,8 @@
+{
+  "productName": "MDeskApp Tauri probe",
+  "version": "0.1.0",
+  "identifier": "local.mdeskapp.webview-probe",
+  "build": { "frontendDist": "site" },
+  "app": { "windows": [], "security": { "csp": null, "capabilities": [] } },
+  "bundle": { "active": false }
+}

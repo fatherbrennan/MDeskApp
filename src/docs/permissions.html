@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Network permissions | MDeskApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <img src="mark.svg" width="32" height="32" alt="">
+      <strong>MDeskApp</strong>
+      <span>Documentation v0.1.0</span>
+      <small>Windows x64</small>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="Guide">
+      <a href="index.html">Overview</a>
+      <a href="build.html">Build your app</a>
+      <a href="runtimes.html">Choose a runtime</a>
+      <a aria-current="page">Network permissions</a>
+      <a href="troubleshooting.html">Troubleshooting</a>
+    </nav>
+    <main>
+      <h1>Network permissions</h1>
+      <p class="lead">Only open pages you trust. A page can exchange data as soon as you allow it to load.</p>
+      <h2>Before a page opens</h2>
+      <p>The original guide has been checked for offline use. Changing any file in <code>src/</code>, adding one or removing one turns on file prompts. Check the file name before choosing <strong>Allow once</strong>. Each new load, including a reload or frame, needs its own approval.</p>
+      <aside>WebRTC, WebTransport and some WebSocket connections can send and receive data without another prompt. Early connections can reveal your IP address even if you deny a later request.</aside>
+      <h2>When a request appears</h2>
+      <p>The app also asks about network requests it can pause. The default is <strong>Deny</strong>. Escape or closing the prompt also denies the attempt.</p>
+      <ul>
+        <li><strong>Allow once</strong> permits the pending attempt.</li>
+        <li><strong>Remember this request</strong> matches the URL, method and resource type. The query is matched even though it is hidden. A later upload can contain different data.</li>
+        <li><strong>Remember this source</strong> allows requests and uploads to the same scheme, host and port. Subdomains need separate approval.</li>
+      </ul>
+      <p>Remembered choices expire when you exit. Redirects are checked again. Browser security rules still apply.</p>
+      <footer><a href="troubleshooting.html">Troubleshooting <span aria-hidden="true">→</span></a></footer>
+    </main>
+  </div>
+</body>
+</html>

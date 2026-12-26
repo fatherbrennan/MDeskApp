@@ -1,0 +1,8 @@
+{
+  "productName": "MDeskApp",
+  "version": "0.1.0",
+  "identifier": "local.mdeskapp.desktop",
+  "build": { "frontendDist": "site" },
+  "app": { "windows": [], "security": { "csp": null, "capabilities": [] } },
+  "bundle": { "active": false }
+}

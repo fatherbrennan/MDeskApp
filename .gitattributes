@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ico binary
+
+# The offline guide is reviewed byte for byte. Preserve all site assets on checkout.
+/src/** -text whitespace=cr-at-eol
+
+# Keep upstream notice text intact.
+/THIRD-PARTY-NOTICES.txt whitespace=-blank-at-eol

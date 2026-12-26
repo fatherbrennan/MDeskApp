@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troubleshooting | MDeskApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <img src="mark.svg" width="32" height="32" alt="">
+      <strong>MDeskApp</strong>
+      <span>Documentation v0.1.0</span>
+      <small>Windows x64</small>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="Guide">
+      <a href="index.html">Overview</a>
+      <a href="build.html">Build your app</a>
+      <a href="runtimes.html">Choose a runtime</a>
+      <a href="permissions.html">Network permissions</a>
+      <a aria-current="page">Troubleshooting</a>
+    </nav>
+    <main>
+      <h1>Troubleshooting</h1>
+      <p class="lead">Start with the source files and the last build message.</p>
+      <h2>The build cannot find a start page</h2>
+      <p>Check the spelling and case of <code>src/index.html</code> or <code>src/docs/index.html</code>. If you removed this guide, create your own home page and <a href="build.html">build again</a>.</p>
+      <h2>The build refuses to replace a folder</h2>
+      <p>Keep <code>.mdesk-outputs.json</code> with the project. Back up any work in the affected output folder before moving it aside. Edit the originals in <code>src/</code>. If an interrupted build left <code>.mdesk-building/</code>, check it for previous outputs before moving it.</p>
+      <h2>The window is blank</h2>
+      <p>Denying the first file can leave an empty window. Reopen the app and check the file name. For Tauri, also check that WebView2 is installed. For Electron, check available space in Windows TEMP.</p>
+      <h2>A style, image or script is missing</h2>
+      <p>Check the relative path from the page and the exact file name. Bundle remote dependencies locally for offline use. An unavailable server, a denied request or a browser restriction can still prevent a resource from loading.</p>
+      <footer><a href="index.html">Overview <span aria-hidden="true">→</span></a></footer>
+    </main>
+  </div>
+</body>
+</html>

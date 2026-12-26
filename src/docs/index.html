@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview | MDeskApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <img src="mark.svg" width="32" height="32" alt="">
+      <strong>MDeskApp</strong>
+      <span>Documentation v0.1.0</span>
+      <small>Windows x64</small>
+    </div>
+  </header>
+  <div class="layout">
+    <nav aria-label="Guide">
+      <a aria-current="page">Overview</a>
+      <a href="build.html">Build your app</a>
+      <a href="runtimes.html">Choose a runtime</a>
+      <a href="permissions.html">Network permissions</a>
+      <a href="troubleshooting.html">Troubleshooting</a>
+    </nav>
+    <main>
+      <h1>Overview</h1>
+      <p class="lead">MDeskApp turns a static website into a Windows app. Your pages, styles, images and scripts travel together in one executable.</p>
+      <figure class="flow" aria-label="Build both Windows apps from src into release">
+        <div><img src="folder.svg" width="48" height="48" alt="">src/</div>
+        <code>bun run build</code>
+        <div><img src="mark.svg" width="48" height="48" alt="">release/</div>
+      </figure>
+      <h2>Start with your site</h2>
+      <p>Put your home page at <code>src/index.html</code>. One build packages the entire <code>src/</code> folder into two apps in <code>release/</code>. <a href="runtimes.html">Choose a runtime</a> and open its executable.</p>
+      <h2>What works offline?</h2>
+      <p>This guide runs entirely from local files. Your site can too. Use relative links and include every font, image and script it needs. The app starts without a web server.</p>
+      <p>Custom pages ask for approval before they open. Read <a href="permissions.html">Network permissions</a> before allowing a page to connect.</p>
+      <footer><a href="build.html">Build your app <span aria-hidden="true">→</span></a></footer>
+    </main>
+  </div>
+</body>
+</html>

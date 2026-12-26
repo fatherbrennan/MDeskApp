@@ -1,0 +1,24 @@
+# Local tools, test runs and editor state
+/.ai/
+/.probe/
+/.vscode/
+/.idea/
+__pycache__/
+node_modules/
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+
+# Generated sites, build state and Windows releases
+/.mdesk-building/
+/.mdesk-outputs.json
+/release/
+/MDeskApp-source.zip
+/electron/site/
+/tauri/site/
+/tauri/target/
+/tauri/gen/
+/tauri/probe/target/
+/tauri/probe/gen/
